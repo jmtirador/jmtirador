@@ -1,6 +1,6 @@
 # Hi, I'm Pepe.
 
-Industrial engineering student at Texas A&M, building real products and getting deeper into product design with each one. So far that means co-founding **[Finch](https://applyfinch.com)** with a friend, shipping **[my dad's company's marketing site](https://san-jose-foods.vercel.app)** from scratch, and putting out smaller agent projects in between.
+Industrial engineering student at Texas A&M, building real products and getting deeper into product design with each one. So far that means co-founding **[Finch](https://applyfinch.com)** with a friend and shipping **[my dad's company's marketing site](https://san-jose-foods.vercel.app)** from scratch.
 
 ## What I'm working on
 
