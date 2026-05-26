@@ -1,6 +1,6 @@
 # Hi, I'm Pepe.
 
-I'm a junior industrial engineering student at Texas A&M, learning to build things by shipping them. Most of what I make these days I make in collaboration with Claude Code, which means I spend less time writing every line and more time deciding what to build, why, and how it should feel.
+Industrial engineering student at Texas A&M, building real products and getting deeper into product design with each one. So far that means co-founding **[Finch](https://applyfinch.com)** with a friend, shipping **[my dad's company's marketing site](https://san-jose-foods.vercel.app)** from scratch, and putting out smaller agent projects in between.
 
 ## What I'm working on
 
