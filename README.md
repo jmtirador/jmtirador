@@ -1,15 +1,15 @@
 # Hi, I'm Pepe.
 
-Industrial engineering student at Texas A&M, building real products and getting deeper into product design with each one. So far that means co-founding **[Finch](https://applyfinch.com)** with a friend and shipping **[my dad's company's marketing site](https://san-jose-foods.vercel.app)** from scratch.
+I'm a senior at Texas A&M (industrial engineering, May 2027). I build products by directing teams of AI coding agents, and I make the product calls from what users actually do.
 
 ## What I'm working on
 
-I co-founded **[Finch](https://applyfinch.com)** with my friend Carlos, a job-application platform that uses agents to tailor resumes and cover letters to specific roles. Carlos leads the engineering and I work on the product side, which means I also get to use the codebase as a way to learn what good systems actually look like in practice.
+**[Finch](https://applyfinch.com)** gives Texas A&M students 3 jobs a week for their major, each with a reason to apply. I co-founded it and I lead product. In October 2026 I directed its relaunch by running up to 8 Claude Code sessions at once. One session plans the work and signs off on it, the others each build in their own copy of the code, and review agents check the work before it merges. The agents write the code; I make the product, design and scope calls and approve what ships. 263 students used it in the 4 weeks after the relaunch. The Finch repos are private, and I'm happy to walk through them on a call.
 
-On my own, I built **[San Jose Foods](https://san-jose-foods.vercel.app)** ([repo](https://github.com/jmtirador/san-jose-foods)), the bilingual marketing site for my dad's international meat trade company. It started out as a "my dad needs a website" favor and turned into the project that taught me Next.js, Tailwind, and how to actually ship something into production for someone who depends on it.
+**[agents-pane](https://github.com/jmtirador/agents-pane)** is the tool I built to run those sessions. It lists every Claude Code session on my Mac, puts the ones waiting on me at the top, lets me peek at or reply to one without opening it, and searches past sessions in under a third of a second. It's open source, with 4 releases in October 2026.
 
-## How I think about this
+**[San Jose Foods](https://sanjosefoods.net)** ([repo](https://github.com/jmtirador/san-jose-foods)) is the English and Spanish site for my family's meat-trade company. Its cut atlas pairs USDA codes with the Mexican name for each cut and builds a WhatsApp quote. I also set up Claude Code for the people who run the company.
 
-What I care most about on any project is the product decisions, not the syntax, so I lean on AI for the building and spend my time deciding what to build, pushing back when its suggestions don't match the goal, and writing things down. The CLAUDE.md files in my repos are how I keep that collaboration honest across sessions, and they've ended up being some of the clearest documentation I've ever written about my own projects.
+## How I work
 
-If anything here looks interesting, the live products are linked above and the code is right here.
+I don't take an agent's word for it. On Finch and agents-pane the agents work from a written spec, write tests as they go, and get reviewed by a separate session that didn't write the code. Then I check the live product myself.
